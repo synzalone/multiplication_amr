@@ -672,7 +672,7 @@
     // =========================================================================
     // TEMPEL URL WEB APP GOOGLE APPS SCRIPT (Deploy -> New Deployment -> Web App)
     // =========================================================================
-    const GAS_WEB_APP_URL = "GANTI_DENGAN_URL_WEB_APP_APPS_SCRIPT_PAK_AMIR";
+    const GAS_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbyyAhoJENGXspKPWpY7v9wAm2-XlqI--uEZGA6WvodKAPoN45Nee4qfY9vuuPZNC49M/exec";
 
     const TOTAL_QUESTIONS = 5;
 
@@ -1293,7 +1293,7 @@
     async function sendOnline() {
       const fb = document.getElementById('send-feedback');
       const btn = document.getElementById('btn-send-online');
-      if (!GAS_WEB_APP_URL || GAS_WEB_APP_URL.includes('GANTI_DENGAN_URL')) {
+      if (!GAS_WEB_APP_URL || GAS_WEB_APP_URL.includes('https://script.google.com/macros/s/AKfycbyyAhoJENGXspKPWpY7v9wAm2-XlqI--uEZGA6WvodKAPoN45Nee4qfY9vuuPZNC49M/exec')) {
         fb.style.color = '#b91c1c';
         fb.textContent = '⚠️ URL Google Apps Script belum dipasang di dalam kode HTML (variabel GAS_WEB_APP_URL).';
         return;
